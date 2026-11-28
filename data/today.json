@@ -1,13 +1,55 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "timeline": [
     {
-      "time": "2026-11-28T15:15:00+03:00",
-      "label": "الحزم × النصر",
-      "note": "دوري روشن السعودي · بريدة",
-      "colors": [["#f47920", "#000000"], ["#fcd116", "#003a8c"]],
-      "source_url": "https://www.saff.com.sa/team.php?id=2"
+      "time": "2026-11-29T15:00:00+03:00",
+      "label": "إيفرتون × ليفربول",
+      "note": "الدوري الإنجليزي · ليفربول",
+      "colors": [
+        [
+          "#003399",
+          "#ffffff"
+        ],
+        [
+          "#c8102e",
+          "#ffffff"
+        ]
+      ],
+      "source_url": "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/premier-league-away/everton-v-liverpool"
+    },
+    {
+      "time": "2026-11-29T18:15:00+03:00",
+      "label": "ديبورتيفو لاكورونيا × برشلونة",
+      "note": "الدوري الإسباني · لاكورونيا",
+      "colors": [
+        [
+          "#0067b1",
+          "#ffffff"
+        ],
+        [
+          "#a50044",
+          "#004d98"
+        ]
+      ],
+      "source_url": "https://www.fcbarcelona.com/en/matches/138412/deportivo-de-la-coruna-fc-barcelona-la-liga-2026-2027"
     }
   ],
-  "notices": []
+  "notices": [
+    {
+      "title": "أمطار رعدية متوسطة إلى غزيرة حتى الخميس، والدعوة إلى الابتعاد عن الأودية ومجاري السيول",
+      "issuer": "الدفاع المدني",
+      "area": "معظم مناطق المملكة",
+      "date": "2026-11-28",
+      "until": "2026-12-03",
+      "source_url": "https://www.spa.gov.sa/N2738266"
+    },
+    {
+      "title": "أمطار رعدية متوسطة إلى غزيرة حتى الأربعاء تشمل ينبع والعلا، وتشتد الاثنين والثلاثاء",
+      "issuer": "المركز الوطني للأرصاد",
+      "area": "منطقة المدينة المنورة",
+      "date": "2026-11-27",
+      "until": "2026-12-02",
+      "source_url": "https://www.spa.gov.sa/N2737796"
+    }
+  ]
 }

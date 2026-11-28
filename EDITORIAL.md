@@ -109,6 +109,18 @@ Kick-off times change at short notice, sometimes the day before. Every match tim
 1. **Official fixtures only.** Take the time from the organiser's own fixtures page: spl.com.sa (Roshn Saudi League), saff.com.sa (national teams, King's Cup and other federation competitions), the-afc.com (AFC competitions), or either club's official website. Never from round previews or news articles.
 2. **Checked on the day.** Re-check every match time on the edition date itself, even if it was confirmed earlier. If today's time can't be confirmed on the official page, drop the item from `timeline` and remove `time` from the city event so it shows as all-day, rather than risk a stale kick-off.
 
+**Roshn Saudi League times: read the league's own feed.** spl.com.sa's fixtures page (spl.com.sa/ar/fixtures-results) loads its matches with JavaScript, so WebFetch only sees «لا توجد بيانات حاليا». The data behind that page is the league's official feed; read it from the shell (it needs api-sdp.spl.com.sa on the account's allowed domains). It counts as the official fixtures page:
+```sh
+# All 306 matches of the 2026/27 season; prints today's (Riyadh date). Set D=YYYY-MM-DD for another day.
+D=${D:-$(TZ=Asia/Riyadh date +%F)}; curl -sS "https://api-sdp.spl.com.sa/v1/spl/football/seasons/spl%3A%3AFootball_Season%3A%3A3677a75aaa514e43b2840e7fa367c91d/matches?matchDayId=&locale=ar-SA&_=$(date +%s)" \
+  | D=$D node -e 'let s="";process.stdin.on("data",c=>s+=c).on("end",()=>{const r=t=>new Date(new Date(t).getTime()+3*36e5).toISOString().slice(0,16);for(const m of JSON.parse(s).matches.filter(m=>m.matchDateUtc&&r(m.matchDateUtc).startsWith(process.env.D)))console.log(r(m.matchDateUtc).slice(11)+"+03:00","|",m.home.shortName,"×",m.away.shortName,"|",m.isUnknownKickOffTime?"TIME NOT SET":m.status,"|",m.stadiumName||"")})'
+```
+- The command converts the feed's UTC kick-off (`matchDateUtc`) to Riyadh time; use the printed time as `time`. Don't use `matchDateLocal`: for some upcoming matches it is UTC, not Riyadh. Skip a match whose line says `TIME NOT SET`.
+- Team names come in Arabic (`locale=ar-SA`); use the club's usual short name in `label` («الهلال × النصر»).
+- Link the item to `https://www.spl.com.sa/ar/fixtures-results`.
+- The long id in the URL is the 2026/27 season. Each August, open spl.com.sa/ar/fixtures-results in a browser, take the new season id from the page's `api-sdp.spl.com.sa/.../seasons/<id>/matches` request, and update this command.
+- If curl is refused or the feed returns no matches, fall back to either club's official fixtures page; if that can't be confirmed either, drop the match as rule 2 says, and say so in the run summary.
+
 ## City events (Riyadh fixed, plus two cities the reader picks)
 `regions` lists the top events per city. The page always shows Riyadh, plus two cities each reader picks from a fixed list (default جدة and the first other city with events). So every city below needs its own research each day.
 - Keys and cities: `riyadh` الرياض · `jeddah` جدة · `makkah` مكة (مكة المكرمة) · `madinah` المدينة (المدينة المنورة) · `eastern` الدمام (Dammam, Khobar, Dhahran) · `alula` العلا · `abha` أبها · `taif` الطائف · `tabuk` تبوك. Don't use `other` (legacy) and don't add keys outside this list; an event elsewhere is left out.

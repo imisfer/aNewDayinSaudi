@@ -1,82 +1,98 @@
 {
-  "edition_date": "2026-11-28",
+  "edition_date": "2026-11-29",
   "status": "pilot",
-  "headline": "2.69 مليون مواطن في القطاع الخاص، و184 مليون مكافئ شجري ضمن «السعودية الخضراء»",
+  "headline": "«كاوست» تخرّج 524 طالبًا بينهم 195 سعوديًا، و64 مشروعًا لمرئيات العموم، والهلال يتصدر",
   "cards": [
     {
-      "category": "عمل",
-      "keyword": "2.69 مليون مواطن",
-      "story": "hrsd-q3-2026-achievements",
-      "title": "2.69 مليون مواطن في القطاع الخاص والبطالة 6.5% في الربع الثاني",
-      "summary": "وفق مؤشرات منظومة الموارد البشرية حتى الربع الثالث 2026، أسهم «هدف» في توظيف أكثر من 406 آلاف مواطن، وبلغ معدل مشاركة السعوديات في القوى العاملة 33.7%.",
-      "date": "2026-11-25",
-      "source_name": "واس",
-      "source_url": "https://www.spa.gov.sa/N2736279"
-    },
-    {
-      "category": "بيئة",
-      "keyword": "«السعودية الخضراء»",
-      "story": "mewa-2026-achievements-sgi-trees",
-      "title": "184 مليون مكافئ شجري زُرعت ضمن مبادرة السعودية الخضراء",
-      "summary": "منها 22.5 مليون خلال 2026، وارتفعت مساحة الأراضي المتدهورة المُعاد تأهيلها إلى 1.25 مليون هكتار، وفق منجزات منظومة البيئة والمياه والزراعة.",
-      "date": "2026-11-26",
-      "source_name": "واس",
-      "source_url": "https://www.spa.gov.sa/N2736858"
-    },
-    {
-      "category": "ابتكار",
-      "keyword": "«سيف 2026»",
-      "story": "safe-2026-awards",
-      "title": "أكثر من 1,200 ابتكار من 55 دولة تنافست في معرض «سيف» بالرياض",
-      "summary": "نال 218 فريقًا الميدالية الذهبية و478 الفضية و357 البرونزية في 14 مجالًا، وتأهل 30 مشروعًا إلى الحفل الختامي يوم الأحد.",
-      "date": "2026-11-26",
-      "source_name": "واس",
-      "source_url": "https://www.spa.gov.sa/N2737250"
-    },
-    {
       "category": "تعليم",
-      "keyword": "جامعة القصيم الـ141",
-      "story": "the-isr-2027-qassim-141",
-      "title": "جامعة القصيم الـ141 عالميًا في تصنيف التايمز للتخصصات البينية 2027",
-      "summary": "تقدّمت 38 مرتبة عن العام السابق من بين 1,058 جامعة، لتبقى ضمن أفضل 200 جامعة في التصنيف للعام الثالث على التوالي.",
-      "date": "2026-11-25",
+      "keyword": "«كاوست»",
+      "story": "kaust-graduation-2026-524",
+      "title": "«كاوست» تحتفي بتخريج 524 طالبًا وطالبة من الدراسات العليا",
+      "summary": "تضم دفعة 2026 خريجين من 57 دولة، بينهم 195 من المملكة، وألقى الكلمة الرئيسة في الحفل البروفيسور عمر ياغي الحائز على جائزة نوبل في الكيمياء.",
+      "date": "2026-11-28",
       "source_name": "واس",
-      "source_url": "https://www.spa.gov.sa/N2736241"
+      "source_url": "https://www.spa.gov.sa/N2738030"
     },
     {
-      "category": "سياحة",
-      "keyword": "شتاء عسير",
-      "story": "asir-winter-2026-launch",
-      "title": "انطلاق موسم شتاء عسير 2026 تحت شعار «بردها دفا»",
-      "summary": "أعلنه أمير المنطقة بتجارب ثقافية وفنية ورياضية وتجارب طهي شعبي وخيارات إقامة بطابع محلي، بالتعاون بين الجهات الحكومية والقطاع الخاص.",
-      "date": "2026-11-27",
+      "category": "خدمات",
+      "keyword": "64 مشروعًا",
+      "story": "istitlaa-64-projects-2026-11-26",
+      "title": "64 مشروعًا من 35 جهة حكومية مطروحة لمرئيات العموم عبر «استطلاع»",
+      "summary": "من بينها العقد الموحد بين شركات التأمين ومقدمي الخدمات الصحية في القطاع الخاص، ومعايير مزاولة المهن الهندسية، ويُغلق الاستطلاع عليهما في 22 و23 ديسمبر.",
+      "date": "2026-11-26",
       "source_name": "واس",
-      "source_url": "https://www.spa.gov.sa/N2737566"
+      "source_url": "https://www.spa.gov.sa/N2736876"
     },
     {
       "category": "رياضة",
-      "keyword": "كأسا ولي العهد للخيل",
-      "story": "crown-prince-cups-horses-61st-2026",
-      "title": "تتويج الفائزين بكأسي ولي العهد للخيل في نسختهما الـ61",
-      "summary": "فاز الجواد «من مثلها» بكأس الإنتاج المحلي والجواد «صياح» بالشوط المصنف دوليًا على مسافة 2400 متر بالجنادرية، بجوائز إجمالية 2.5 مليون ريال.",
-      "date": "2026-11-27",
+      "keyword": "الهلال يتصدر",
+      "story": "rsl-r13-hilal-ettifaq-top-2026-11",
+      "title": "الهلال يتصدر دوري روشن بفوزه على الاتفاق 3-1",
+      "summary": "سجّل واتكينز هدفين وأضاف سافيتش الثالث في الجولة الـ13 على ملعب إيجو بالدمام، ليرفع الهلال رصيده إلى 33 نقطة في الصدارة.",
+      "date": "2026-11-28",
       "source_name": "واس",
-      "source_url": "https://www.spa.gov.sa/N2737922"
+      "source_url": "https://www.spa.gov.sa/N2738345"
     },
     {
-      "category": "سياحة",
-      "keyword": "شتاء مكة",
-      "story": "makkah-winter-2026-2nd",
-      "title": "«شتاء مكة» يعود في نسخته الثانية بوجهات ثقافية وترفيهية",
-      "summary": "أطلقته أمانة العاصمة المقدسة بوجهات موسمية تجمع الأسواق التراثية وفنون الطهي والقهوة، إلى جانب فعاليات ثقافية في مركزي حراء وجبل ثور الثقافيين.",
-      "date": "2026-11-26",
+      "category": "نقل",
+      "keyword": "3 جوائز «إيفي»",
+      "story": "saudia-effie-mena-2026",
+      "title": "«السعودية» تنال 3 جوائز في «إيفي» الشرق الأوسط وشمال أفريقيا 2026",
+      "summary": "حصدت مبادرة «طيّرها» الذهبية والفضية والبرونزية في ثلاث فئات، لترتفع جوائز الناقل الوطني التسويقية خلال العام إلى 40 جائزة إقليمية وعالمية.",
+      "date": "2026-11-28",
       "source_name": "واس",
-      "source_url": "https://www.spa.gov.sa/N2737006"
+      "source_url": "https://www.spa.gov.sa/N2738078"
+    },
+    {
+      "category": "ثقافة",
+      "keyword": "«على خطى حاتم الطائي»",
+      "story": "hail-hatim-altai-trail-trial2-2026",
+      "title": "685 مشاركًا من 20 جنسية في رحلة «على خطى حاتم الطائي» بحائل",
+      "summary": "سار المشاركون عبر جبل السمراء إلى موقدة حاتم الطائي، تمهيدًا لفعالية رئيسة في يناير 2027 تستهدف تسجيل أكبر تجمع لممارسي المشي الجبلي في موسوعة غينيس.",
+      "date": "2026-11-28",
+      "source_name": "واس",
+      "source_url": "https://www.spa.gov.sa/N2738155"
+    },
+    {
+      "category": "بيئة",
+      "keyword": "متنزه أبا القلات",
+      "story": "aba-alqalat-park-ehsan-afforestation-2026",
+      "title": "تشجير متنزه أبا القلات الوطني بالمجمعة بتمويل عبر منصة «إحسان»",
+      "summary": "يمتد المشروع على أكثر من 2.3 مليون متر مربع بالتعاون مع جمعية البراري الأهلية، ويعتمد ري أشجاره كليًا على المياه المجددة وحصاد مياه الأمطار.",
+      "date": "2026-11-28",
+      "source_name": "واس",
+      "source_url": "https://www.spa.gov.sa/N2738207"
+    },
+    {
+      "category": "عمل",
+      "keyword": "شبكة السلامة المهنية",
+      "story": "oic-oshnet-saudi-chair-2026",
+      "title": "المملكة تترأس شبكة السلامة والصحة المهنية بمنظمة التعاون الإسلامي",
+      "summary": "انتُخب المجلس الوطني للسلامة والصحة المهنية لرئاسة الشبكة خلال اجتماعها السنوي في 23 نوفمبر، فيما انتُخبت ماليزيا والسنغال نائبين للرئيس.",
+      "date": "2026-11-28",
+      "source_name": "واس",
+      "source_url": "https://www.spa.gov.sa/N2738358"
     }
   ],
   "notices": [
     {
-      "title": "أمطار رعدية متوسطة إلى غزيرة على منطقة المدينة المنورة من الأحد حتى الأربعاء",
+      "title": "أمطار رعدية متوسطة إلى غزيرة حتى الخميس، والدعوة إلى الابتعاد عن الأودية ومجاري السيول",
+      "issuer": "الدفاع المدني",
+      "area": "معظم مناطق المملكة",
+      "date": "2026-11-28",
+      "until": "2026-12-03",
+      "source_url": "https://www.spa.gov.sa/N2738266"
+    },
+    {
+      "title": "عودة الدراسة اليوم في مكة المكرمة والمدينة المنورة وجدة والطائف، وبقية المناطق الاثنين",
+      "issuer": "وزارة التعليم",
+      "area": "مكة والمدينة وجدة والطائف",
+      "date": "2026-11-29",
+      "until": "2026-11-30",
+      "source_url": "https://www.okaz.com.sa/local/na/2277870"
+    },
+    {
+      "title": "أمطار رعدية متوسطة إلى غزيرة حتى الأربعاء تشمل ينبع والعلا، وتشتد الاثنين والثلاثاء",
       "issuer": "المركز الوطني للأرصاد",
       "area": "منطقة المدينة المنورة",
       "date": "2026-11-27",
@@ -104,77 +120,62 @@
   "events": [],
   "timeline": [
     {
-      "time": "2026-11-28T15:15:00+03:00",
-      "label": "الحزم × النصر",
-      "note": "دوري روشن السعودي · بريدة",
+      "time": "2026-11-29T15:00:00+03:00",
+      "label": "إيفرتون × ليفربول",
+      "note": "الدوري الإنجليزي · ليفربول",
       "colors": [
         [
-          "#f47920",
-          "#000000"
-        ],
-        [
-          "#fcd116",
-          "#003a8c"
-        ]
-      ],
-      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
-    },
-    {
-      "time": "2026-11-28T17:20:00+03:00",
-      "label": "الاتفاق × الهلال",
-      "note": "دوري روشن السعودي · الدمام",
-      "colors": [
-        [
-          "#00843d",
-          "#d71920"
-        ],
-        [
-          "#0050a0",
-          "#ffffff"
-        ]
-      ],
-      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
-    },
-    {
-      "time": "2026-11-28T20:30:00+03:00",
-      "label": "الأهلي × التعاون",
-      "note": "دوري روشن السعودي · جدة",
-      "colors": [
-        [
-          "#007a3d",
+          "#003399",
           "#ffffff"
         ],
         [
-          "#ffcc00",
-          "#000000"
+          "#c8102e",
+          "#ffffff"
         ]
       ],
-      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+      "source_url": "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/premier-league-away/everton-v-liverpool"
+    },
+    {
+      "time": "2026-11-29T18:15:00+03:00",
+      "label": "ديبورتيفو لاكورونيا × برشلونة",
+      "note": "الدوري الإسباني · لاكورونيا",
+      "colors": [
+        [
+          "#0067b1",
+          "#ffffff"
+        ],
+        [
+          "#a50044",
+          "#004d98"
+        ]
+      ],
+      "source_url": "https://www.fcbarcelona.com/en/matches/138412/deportivo-de-la-coruna-fc-barcelona-la-liga-2026-2027"
+    },
+    {
+      "time": "2026-11-29T19:30:00+03:00",
+      "label": "آرسنال × مانشستر سيتي",
+      "note": "الدوري الإنجليزي · لندن",
+      "colors": [
+        [
+          "#ef0107",
+          "#ffffff"
+        ],
+        [
+          "#6cabdd",
+          "#1c2c5b"
+        ]
+      ],
+      "source_url": "https://www.mancity.com/news/mens/arsenal-v-city-match-preview-pl-29-nov-63931129"
     }
   ],
   "regions": {
     "riyadh": [
-      {
-        "title": "موسم سباقات الرياض للفروسية",
-        "place": "ميدان الملك عبدالعزيز للفروسية",
-        "start": "2026-10-16",
-        "end": "2027-04-17",
-        "when": "الجمعة والسبت",
-        "source_url": "https://www.spa.gov.sa/N2703270"
-      },
       {
         "title": "مهرجان الملك عبدالعزيز للصقور",
         "place": "ملهم، شمال الرياض",
         "start": "2026-11-17",
         "end": "2026-11-30",
         "source_url": "https://www.spa.gov.sa/N2727170"
-      },
-      {
-        "title": "مهرجان «اثنوسبورت» الثقافي",
-        "place": "المربع الجديد، الرياض",
-        "start": "2026-11-19",
-        "end": "2026-11-28",
-        "source_url": "https://www.spa.gov.sa/N2732050"
       },
       {
         "title": "بطولة «قفز السعودية» لقفز الحواجز",
@@ -185,43 +186,117 @@
         "source_url": "https://www.spa.gov.sa/N2736380"
       },
       {
-        "title": "«شتوية سكة الأطعمة»",
-        "place": "وسط الرياض",
-        "start": "2026-11-26",
-        "end": "2026-11-28",
-        "source_url": "https://www.spa.gov.sa/N2737309"
+        "title": "الهلال × الدرعية في دوري روشن",
+        "place": "المملكة أرينا",
+        "start": "2026-12-03",
+        "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+      },
+      {
+        "title": "ليلة أصالة",
+        "place": "محمد عبده أرينا",
+        "start": "2026-12-04",
+        "source_url": "https://webook.com/en/SA/RUH/music-events/events/assala-night-concert-tickets-rs27-tickets-383737"
+      },
+      {
+        "title": "النصر × القادسية في دوري روشن",
+        "place": "الأول بارك",
+        "start": "2026-12-04",
+        "source_url": "https://www.spl.com.sa/ar/fixtures-results#nassr-qadsiah"
+      }
+    ],
+    "jeddah": [
+      {
+        "title": "حفل طارق العربي طورقان وأبنائه",
+        "place": "جامعة دار الحكمة",
+        "start": "2026-12-04",
+        "source_url": "https://jeddah.platinumlist.net/event-tickets/109980/tarek-al-arabi-tourgane-and-his-children-in-jeddah"
+      },
+      {
+        "title": "الأهلي × الفيصلي في دوري روشن",
+        "place": "ملعب الأمير عبدالله الفيصل",
+        "start": "2026-12-04",
+        "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+      },
+      {
+        "title": "سباق جدة للفورمولا إي",
+        "place": "حلبة كورنيش جدة",
+        "start": "2026-12-18",
+        "source_url": "https://webook.com/en/sa/jed/sports-event/events/e-prix-2027-day-1"
+      }
+    ],
+    "makkah": [
+      {
+        "title": "«سوق القوافل وحكاياته»",
+        "place": "حي حراء الثقافي",
+        "start": "2026-10-18",
+        "end": "2026-12-31",
+        "source_url": "https://www.spa.gov.sa/N2704120"
       }
     ],
     "eastern": [
       {
-        "title": "سباقا الدراجات والجري في القطيف",
-        "place": "كورنيش القطيف",
-        "start": "2026-11-26",
-        "end": "2026-11-28",
-        "source_url": "https://www.spa.gov.sa/N2729911"
+        "title": "الخليج × الاتحاد في دوري روشن",
+        "place": "ملعب الأمير محمد بن فهد",
+        "start": "2026-12-04",
+        "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+      },
+      {
+        "title": "جولة في استاد أرامكو",
+        "place": "استاد أرامكو، الخبر",
+        "start": "2026-11-14",
+        "end": "2026-12-09",
+        "source_url": "https://webook.com/en/SA/khb/sports-event/events/aramco-stadium-tour"
+      },
+      {
+        "title": "نهائيات «بي إف إل» الشرق الأوسط 12",
+        "place": "معرض الظهران إكسبو",
+        "start": "2026-12-11",
+        "source_url": "https://khobar.platinumlist.net/event-tickets/pfl-mena-khobar"
       }
     ],
     "alula": [
       {
-        "title": "مسار المشي بين معالم الحِجر الجيولوجية",
-        "place": "الحِجر، العلا",
-        "start": "2026-10-24",
-        "end": "2026-12-12",
-        "when": "كل سبت من 24 أكتوبر",
-        "source_url": "https://www.experiencealula.com/ar/whats-on/hegra-geology-hike"
+        "title": "جلسات تذوق الأفلام",
+        "place": "العلا",
+        "start": "2026-12-02",
+        "end": "2026-12-04",
+        "source_url": "https://www.experiencealula.com/en/whats-on/film-appreciation"
+      },
+      {
+        "title": "«قصة بقصة» لتبادل الحكايات",
+        "place": "هنا سبيس، البلدة القديمة",
+        "start": "2026-09-24",
+        "end": "2026-12-31",
+        "when": "كل خميس",
+        "source_url": "https://www.experiencealula.com/en/whats-on/events/qissa-bi-qissa"
+      },
+      {
+        "kind": "experience",
+        "title": "أمسيات دادان الحصرية",
+        "place": "دادان، العلا",
+        "available": "كل خميس حتى 10 ديسمبر",
+        "until": "2026-12-10",
+        "source_url": "https://www.experiencealula.com/en/whats-on/dadan-discoveries-exclusive-evening-access"
+      }
+    ],
+    "abha": [
+      {
+        "title": "أبها × الخلود في دوري روشن",
+        "place": "مدينة الأمير سلطان الرياضية",
+        "start": "2026-12-07",
+        "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+      }
+    ],
+    "tabuk": [
+      {
+        "title": "نيوم × الخلود في دوري روشن",
+        "place": "مدينة الملك خالد الرياضية",
+        "start": "2026-12-04",
+        "source_url": "https://www.spl.com.sa/ar/fixtures-results"
       }
     ]
   },
   "world_view": [
-    {
-      "kind": "body",
-      "title": "المملكة الأولى عالميًا في استخدام التقنية والـ42 في مؤشر الابتكار 2026",
-      "outlet": "الويبو",
-      "date": "2026-09-29",
-      "source_url": "https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html",
-      "story": "wipo-gii-2026-saudi-42",
-      "summary": "تقدّمت المملكة إلى المركز 42 في مؤشر الابتكار العالمي 2026 وحلّت الأولى عالميًا في استخدام تقنية المعلومات والاتصالات، ودخلت الرياض قائمة أكبر 100 تجمع للابتكار في المركز 92."
-    },
     {
       "kind": "body",
       "title": "جامعة «كاوست» الأولى عربيًا للعام الرابع في تصنيف التايمز 2027",

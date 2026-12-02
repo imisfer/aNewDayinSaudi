@@ -1,25 +1,26 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "timeline": [
     {
-      "time": "2026-12-02T22:30:00+03:00",
-      "label": "ليفربول × سندرلاند",
-      "note": "الدوري الإنجليزي · ليفربول",
+      "time": "2026-12-03T17:40:00+03:00",
+      "label": "الشباب × الاتفاق",
+      "note": "دوري روشن السعودي · الرياض",
       "colors": [
-        ["#c8102e", "#ffffff"],
-        ["#eb172b", "#ffffff"]
+        ["#ffffff", "#000000"],
+        ["#00843d", "#d71920"]
       ],
-      "source_url": "https://www.liverpoolfc.com/tickets/tickets-availability/liverpool-fc-v-sunderland-2-dec-2026-0800pm-571"
+      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+    },
+    {
+      "time": "2026-12-03T20:30:00+03:00",
+      "label": "الهلال × الدرعية",
+      "note": "دوري روشن السعودي · الرياض",
+      "colors": [
+        ["#0050a0", "#ffffff"],
+        ["#6b3e26", "#e3d3b5"]
+      ],
+      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
     }
   ],
-  "notices": [
-    {
-      "title": "تنبيه من أمطار مع رياح شديدة وبرد وجريان سيول وتدنٍّ في الرؤية حتى الثالثة مساءً",
-      "issuer": "المركز الوطني للأرصاد",
-      "area": "منطقة الرياض",
-      "date": "2026-12-01",
-      "until": "2026-12-02",
-      "source_url": "https://www.spa.gov.sa/N2741069"
-    }
-  ]
+  "notices": []
 }

@@ -1,45 +1,36 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "timeline": [
     {
-      "time": "2026-12-04T15:55:00+03:00",
-      "label": "الخليج × الاتحاد",
-      "note": "دوري روشن السعودي · الدمام",
+      "time": "2026-12-05T15:30:00+03:00",
+      "label": "تشيلسي × ليفربول",
+      "note": "الدوري الإنجليزي · لندن",
       "colors": [
-        ["#00843d", "#fcd116"],
-        ["#fcd116", "#000000"]
+        ["#034694", "#ffffff"],
+        ["#c8102e", "#ffffff"]
       ],
-      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+      "source_url": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-confirmed-for-liverpool-in-december"
     },
     {
-      "time": "2026-12-04T18:15:00+03:00",
-      "label": "الأهلي × الفيصلي",
-      "note": "دوري روشن السعودي · جدة",
+      "time": "2026-12-05T23:00:00+03:00",
+      "label": "برينتفورد × مانشستر سيتي",
+      "note": "الدوري الإنجليزي · لندن",
       "colors": [
-        ["#007a3d", "#ffffff"],
-        ["#7b1e3a", "#ffffff"]
+        ["#e30613", "#ffffff"],
+        ["#6cabdd", "#1c2c5b"]
       ],
-      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+      "source_url": "https://www.mancity.com/news/mens/brentford-v-city-match-preview-pl-5-dec-63931812"
     },
     {
-      "time": "2026-12-04T20:30:00+03:00",
-      "label": "النصر × القادسية",
-      "note": "دوري روشن السعودي · الرياض",
+      "time": "2026-12-05T23:00:00+03:00",
+      "label": "برشلونة × سيلتا فيغو",
+      "note": "الدوري الإسباني · برشلونة",
       "colors": [
-        ["#fcd116", "#003a8c"],
-        ["#d71920", "#fcd116"]
+        ["#a50044", "#004d98"],
+        ["#8ac3ee", "#ffffff"]
       ],
-      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+      "source_url": "https://www.fcbarcelona.com/en/football/first-team/schedule"
     }
   ],
-  "notices": [
-    {
-      "title": "تنبيه من ضباب كثيف يخفض مدى الرؤية إلى كيلومتر أو أقل حتى العاشرة صباحًا",
-      "issuer": "المركز الوطني للأرصاد",
-      "area": "طريف",
-      "date": "2026-12-03",
-      "until": "2026-12-04",
-      "source_url": "https://www.spa.gov.sa/N2742652"
-    }
-  ]
+  "notices": []
 }

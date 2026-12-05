@@ -1,35 +1,15 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "timeline": [
     {
-      "time": "2026-12-05T15:30:00+03:00",
-      "label": "تشيلسي × ليفربول",
-      "note": "الدوري الإنجليزي · لندن",
+      "time": "2026-12-06T18:15:00+03:00",
+      "label": "أتلتيك بلباو × ريال مدريد",
+      "note": "الدوري الإسباني · بلباو",
       "colors": [
-        ["#034694", "#ffffff"],
-        ["#c8102e", "#ffffff"]
+        ["#ee2523", "#ffffff"],
+        ["#ffffff", "#00529f"]
       ],
-      "source_url": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-confirmed-for-liverpool-in-december"
-    },
-    {
-      "time": "2026-12-05T23:00:00+03:00",
-      "label": "برينتفورد × مانشستر سيتي",
-      "note": "الدوري الإنجليزي · لندن",
-      "colors": [
-        ["#e30613", "#ffffff"],
-        ["#6cabdd", "#1c2c5b"]
-      ],
-      "source_url": "https://www.mancity.com/news/mens/brentford-v-city-match-preview-pl-5-dec-63931812"
-    },
-    {
-      "time": "2026-12-05T23:00:00+03:00",
-      "label": "برشلونة × سيلتا فيغو",
-      "note": "الدوري الإسباني · برشلونة",
-      "colors": [
-        ["#a50044", "#004d98"],
-        ["#8ac3ee", "#ffffff"]
-      ],
-      "source_url": "https://www.fcbarcelona.com/en/football/first-team/schedule"
+      "source_url": "https://www.realmadrid.com/en-US/football/games/la-liga/athletic-club-real-madrid/06-12-2026"
     }
   ],
   "notices": []

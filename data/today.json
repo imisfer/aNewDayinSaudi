@@ -1,15 +1,35 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "timeline": [
     {
-      "time": "2026-12-06T18:15:00+03:00",
-      "label": "أتلتيك بلباو × ريال مدريد",
-      "note": "الدوري الإسباني · بلباو",
+      "time": "2026-12-07T19:00:00+03:00",
+      "label": "القادسية × الشمال",
+      "note": "نخبة آسيا · الدمام",
       "colors": [
-        ["#ee2523", "#ffffff"],
-        ["#ffffff", "#00529f"]
+        ["#d71920", "#fcd116"],
+        ["#ffffff", "#c8102e"]
       ],
-      "source_url": "https://www.realmadrid.com/en-US/football/games/la-liga/athletic-club-real-madrid/06-12-2026"
+      "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-qadsiah-club-ksa-v-al-shamal-sc-qat"
+    },
+    {
+      "time": "2026-12-07T19:00:00+03:00",
+      "label": "الوصل × الاتحاد",
+      "note": "نخبة آسيا · دبي",
+      "colors": [
+        ["#f9d71c", "#000000"],
+        ["#fcd116", "#000000"]
+      ],
+      "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-wasl-fc-uae-v-al-ittihad-club-ksa"
+    },
+    {
+      "time": "2026-12-07T21:15:00+03:00",
+      "label": "الهلال × العين",
+      "note": "نخبة آسيا · الرياض",
+      "colors": [
+        ["#0050a0", "#ffffff"],
+        ["#5b2c83", "#ffffff"]
+      ],
+      "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-hilal-sfc-ksa-v-al-ain-fc-uae"
     }
   ],
   "notices": []

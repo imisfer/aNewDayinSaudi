@@ -999,13 +999,21 @@
   // Timed items for today's line: the edition's timeline plus city events that carry a start time.
   function timedToday(ed) {
     const out = (ed.timeline || []).slice();
-    const seen = new Set(out.map((x) => x.label + x.time));
+    // Same item can arrive from the timeline and a city list with different wording
+    // ("الاتحاد × الأهلي" vs "الاتحاد × الأهلي في دوري روشن"); a match is keyed by its two teams and kick-off.
+    const key = (t, time) => {
+      let s = String(t || "").replace(/\s+/g, " ").trim();
+      if (s.includes("×")) s = s.replace(/\s+(في|–|-)\s.*$/, "").split("×").map((x) => x.trim()).sort().join("×");
+      const teams = s;
+      return teams + "|" + String(time).slice(0, 16);
+    };
+    const seen = new Set(out.map((x) => key(x.label, x.time)));
     for (const [key, name] of CITIES) {
       for (const e of (ed.regions || {})[key] || []) {
         if (!e.time || !happensToday(e, e.start, e.end)) continue;
         const time = `${todayISO}T${e.time}:00+03:00`;
-        if (seen.has(e.title + time)) continue;
-        seen.add(e.title + time);
+        if (seen.has(key(e.title, time))) continue;
+        seen.add(key(e.title, time));
         out.push({ time, label: isMatch(e) ? e.title.replace(/\s*[–-]\s*[^–×-]*$/, "") : e.title, note: [name, e.place].join(" · "), source_url: e.source_url, colors: e.colors, duration: e.duration });
       }
     }

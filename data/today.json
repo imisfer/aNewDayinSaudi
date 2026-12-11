@@ -1,25 +1,11 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "timeline": [
     {
-      "time": "2026-12-11T14:40:00+03:00",
-      "label": "القادسية × الفتح",
-      "note": "دوري روشن · الخبر",
-      "colors": [["#d71920", "#fcd116"], ["#0057b8", "#ffffff"]],
-      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
-    },
-    {
-      "time": "2026-12-11T17:50:00+03:00",
-      "label": "الخلود × الهلال",
-      "note": "دوري روشن · الرس",
-      "colors": [["#a6192e", "#ffffff"], ["#0050a0", "#ffffff"]],
-      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
-    },
-    {
-      "time": "2026-12-11T20:30:00+03:00",
-      "label": "الاتحاد × الأهلي",
-      "note": "دوري روشن · جدة",
-      "colors": [["#fcd116", "#000000"], ["#007a3d", "#ffffff"]],
+      "time": "2026-12-12T19:00:00+03:00",
+      "label": "النصر × الشباب",
+      "note": "دوري روشن · الرياض",
+      "colors": [["#fcd116", "#003a8c"], ["#ffffff", "#000000"]],
       "source_url": "https://www.spl.com.sa/ar/fixtures-results"
     }
   ],

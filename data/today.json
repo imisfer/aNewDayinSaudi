@@ -1,12 +1,19 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timeline": [
     {
-      "time": "2026-12-12T19:00:00+03:00",
-      "label": "النصر × الشباب",
-      "note": "دوري روشن · الرياض",
-      "colors": [["#fcd116", "#003a8c"], ["#ffffff", "#000000"]],
-      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+      "time": "2026-12-13T22:00:00+03:00",
+      "label": "كريستال بالاس × مانشستر يونايتد",
+      "note": "الدوري الإنجليزي · لندن",
+      "colors": [["#1b458f", "#c4122e"], ["#da291c", "#000000"]],
+      "source_url": "https://www.manutd.com/en/matches/mens-team/crystal-palace-fc-v-manchester-united-premier-league-20261213"
+    },
+    {
+      "time": "2026-12-13T23:00:00+03:00",
+      "label": "ريال مدريد × أوساسونا",
+      "note": "الدوري الإسباني · مدريد",
+      "colors": [["#ffffff", "#00529f"], ["#d91a21", "#0a346f"]],
+      "source_url": "https://www.realmadrid.com/en-US/football/games/tickets/real-madrid-osasuna-13-12-2026"
     }
   ],
   "notices": []

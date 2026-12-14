@@ -1,19 +1,26 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "timeline": [
     {
-      "time": "2026-12-13T22:00:00+03:00",
-      "label": "كريستال بالاس × مانشستر يونايتد",
-      "note": "الدوري الإنجليزي · لندن",
-      "colors": [["#1b458f", "#c4122e"], ["#da291c", "#000000"]],
-      "source_url": "https://www.manutd.com/en/matches/mens-team/crystal-palace-fc-v-manchester-united-premier-league-20261213"
+      "time": "2026-12-15T17:50:00+03:00",
+      "label": "الحزم × القادسية",
+      "note": "دوري روشن · الرس",
+      "colors": [["#f47920", "#000000"], ["#d71920", "#fcd116"]],
+      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
     },
     {
-      "time": "2026-12-13T23:00:00+03:00",
-      "label": "ريال مدريد × أوساسونا",
-      "note": "الدوري الإسباني · مدريد",
-      "colors": [["#ffffff", "#00529f"], ["#d91a21", "#0a346f"]],
-      "source_url": "https://www.realmadrid.com/en-US/football/games/tickets/real-madrid-osasuna-13-12-2026"
+      "time": "2026-12-15T20:30:00+03:00",
+      "label": "الأهلي × الاتفاق",
+      "note": "دوري روشن · جدة",
+      "colors": [["#007a3d", "#ffffff"], ["#006a4e", "#d71920"]],
+      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+    },
+    {
+      "time": "2026-12-15T23:00:00+03:00",
+      "label": "مانشستر سيتي × برادفورد سيتي",
+      "note": "كأس الرابطة الإنجليزية · مانشستر",
+      "colors": [["#6cabdd", "#1c2c5b"], ["#7a1630", "#f2a900"]],
+      "source_url": "https://www.mancity.com/fixtures"
     }
   ],
   "notices": []

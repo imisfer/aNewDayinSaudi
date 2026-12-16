@@ -1,36 +1,27 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "timeline": [
     {
-      "time": "2026-12-16T17:45:00+03:00",
-      "label": "الشباب × نيوم",
+      "time": "2026-12-17T17:45:00+03:00",
+      "label": "الرياض × الاتحاد",
       "note": "دوري روشن · الرياض",
-      "colors": [["#ffffff", "#000000"], ["#0a6cd6", "#ffffff"]],
+      "colors": [["#d71920", "#000000"], ["#fcd116", "#000000"]],
       "source_url": "https://www.spl.com.sa/ar/fixtures-results"
     },
     {
-      "time": "2026-12-16T19:00:00+03:00",
-      "label": "الفيحاء × النصر",
-      "note": "دوري روشن · المجمعة",
-      "colors": [["#f36f21", "#14284b"], ["#fcd116", "#003a8c"]],
+      "time": "2026-12-17T19:00:00+03:00",
+      "label": "الهلال × أبها",
+      "note": "دوري روشن · الرياض",
+      "colors": [["#0050a0", "#ffffff"], ["#ffffff", "#0057b8"]],
       "source_url": "https://www.spl.com.sa/ar/fixtures-results"
     },
     {
-      "time": "2026-12-16T23:00:00+03:00",
-      "label": "ليفربول × بورنموث",
-      "note": "كأس الرابطة الإنجليزية · ليفربول",
-      "colors": [["#c8102e", "#ffffff"], ["#da291c", "#000000"]],
-      "source_url": "https://www.liverpoolfc.com/news/liverpool-bournemouth-carabao-cup-quarter-final-fixture-details"
+      "time": "2026-12-17T23:00:00+03:00",
+      "label": "ريال أفيلا × ريال مدريد",
+      "note": "كأس ملك إسبانيا · أفيلا",
+      "colors": [["#c8102e", "#ffffff"], ["#ffffff", "#00529f"]],
+      "source_url": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-equipo-se-esta-entrenando-16-12-2026"
     }
   ],
-  "notices": [
-    {
-      "title": "أتربة مثارة ورياح نشطة تحدّ من الرؤية على الرياض ومحافظاتها حتى 6 مساءً",
-      "issuer": "المركز الوطني للأرصاد",
-      "area": "منطقة الرياض",
-      "date": "2026-12-15",
-      "until": "2026-12-16",
-      "source_url": "https://www.spa.gov.sa/N2755329"
-    }
-  ]
+  "notices": []
 }

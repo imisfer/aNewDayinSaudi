@@ -1,27 +1,22 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timeline": [
     {
-      "time": "2026-12-17T17:45:00+03:00",
-      "label": "الرياض × الاتحاد",
-      "note": "دوري روشن · الرياض",
-      "colors": [["#d71920", "#000000"], ["#fcd116", "#000000"]],
-      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
-    },
-    {
-      "time": "2026-12-17T19:00:00+03:00",
-      "label": "الهلال × أبها",
-      "note": "دوري روشن · الرياض",
-      "colors": [["#0050a0", "#ffffff"], ["#ffffff", "#0057b8"]],
-      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
-    },
-    {
-      "time": "2026-12-17T23:00:00+03:00",
-      "label": "ريال أفيلا × ريال مدريد",
-      "note": "كأس ملك إسبانيا · أفيلا",
-      "colors": [["#c8102e", "#ffffff"], ["#ffffff", "#00529f"]],
-      "source_url": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-equipo-se-esta-entrenando-16-12-2026"
+      "time": "2026-12-18T22:30:00+03:00",
+      "label": "بايرن ميونخ × فيردر بريمن",
+      "note": "الدوري الألماني · ميونخ",
+      "colors": [["#dc052d", "#ffffff"], ["#1d9053", "#ffffff"]],
+      "source_url": "https://fcbayern.com/en/news/2026/12/opposition-profile-what-makes-bremen-dangerous"
     }
   ],
-  "notices": []
+  "notices": [
+    {
+      "title": "انخفاض ملموس في درجات الحرارة حتى الاثنين، والصغرى دون الصفر",
+      "issuer": "المركز الوطني للأرصاد",
+      "area": "شمال المملكة",
+      "date": "2026-12-17",
+      "until": "2026-12-21",
+      "source_url": "https://www.spa.gov.sa/N2756756"
+    }
+  ]
 }

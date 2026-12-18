@@ -1,19 +1,54 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "timeline": [
     {
-      "time": "2026-12-18T22:30:00+03:00",
-      "label": "بايرن ميونخ × فيردر بريمن",
-      "note": "الدوري الألماني · ميونخ",
-      "colors": [["#dc052d", "#ffffff"], ["#1d9053", "#ffffff"]],
-      "source_url": "https://fcbayern.com/en/news/2026/12/opposition-profile-what-makes-bremen-dangerous"
+      "time": "2026-12-19T07:00:00+03:00",
+      "label": "انطلاق نصف ماراثون العلا",
+      "note": "21.1 كم · من صخرة الفيل إلى مرايا",
+      "colors": ["#c8a165", "#7a4b2a"],
+      "source_url": "https://www.spa.gov.sa/N2757560"
+    },
+    {
+      "time": "2026-12-19T19:00:00+03:00",
+      "label": "القادسية × الأهلي",
+      "note": "نصف نهائي كأس السوبر السعودي · الكويت",
+      "colors": [["#d71920", "#fcd116"], ["#007a3d", "#ffffff"]],
+      "source_url": "https://www.saff.com.sa/championship.php?id=455"
+    },
+    {
+      "time": "2026-12-19T18:00:00+03:00",
+      "label": "مانشستر سيتي × هال سيتي",
+      "note": "الدوري الإنجليزي · مانشستر",
+      "colors": [["#6cabdd", "#1c2c5b"], ["#f5a12d", "#000000"]],
+      "source_url": "https://www.mancity.com/news/mens/city-v-hull-match-preview-pl-19-dec-63932956"
+    },
+    {
+      "time": "2026-12-19T20:30:00+03:00",
+      "label": "ليفربول × توتنهام",
+      "note": "الدوري الإنجليزي · ليفربول",
+      "colors": [["#c8102e", "#ffffff"], ["#ffffff", "#132257"]],
+      "source_url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-tv-channels-live-commentary-watch-highlights-and-more"
+    },
+    {
+      "time": "2026-12-19T23:00:00+03:00",
+      "label": "برشلونة × ريال سوسيداد",
+      "note": "الدوري الإسباني · برشلونة",
+      "colors": [["#a50044", "#004d98"], ["#0067b1", "#ffffff"]],
+      "source_url": "https://www.fcbarcelona.com/en/football/first-team/news/4615401/december-with-three-competitions-in-play"
     }
   ],
   "notices": [
     {
-      "title": "انخفاض ملموس في درجات الحرارة حتى الاثنين، والصغرى دون الصفر",
+      "title": "رياح شديدة تكاد تحجب الرؤية على الطرق السريعة، من 2 صباحًا حتى 6 مساءً",
       "issuer": "المركز الوطني للأرصاد",
-      "area": "شمال المملكة",
+      "area": "محافظة رابغ",
+      "date": "2026-12-18",
+      "until": "2026-12-19",
+      "source_url": "https://www.spa.gov.sa/N2757915"
+    },
+    {
+      "title": "الصغرى دون الصفر شمالًا حتى الاثنين، والبرودة تمتد إلى القصيم وشمالي الرياض والشرقية",
+      "issuer": "المركز الوطني للأرصاد",
       "date": "2026-12-17",
       "until": "2026-12-21",
       "source_url": "https://www.spa.gov.sa/N2756756"

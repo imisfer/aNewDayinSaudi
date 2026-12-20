@@ -1,53 +1,29 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timeline": [
     {
-      "time": "2026-12-20T19:30:00+03:00",
-      "label": "أرسنال × مانشستر يونايتد",
-      "note": "الدوري الإنجليزي · لندن",
-      "colors": [["#ef0107", "#ffffff"], ["#da291c", "#000000"]],
-      "source_url": "https://www.manutd.com/en/matches/mens-team/fixtures"
+      "time": "2026-12-21T17:45:00+03:00",
+      "label": "الرياض × الهلال",
+      "note": "دوري روشن · الرياض",
+      "colors": [["#d71920", "#000000"], ["#0050a0", "#ffffff"]],
+      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
     },
     {
-      "time": "2026-12-20T23:00:00+03:00",
-      "label": "ديبورتيفو لاكورونيا × ريال مدريد",
-      "note": "الدوري الإسباني · لاكورونيا",
-      "colors": [["#0067b1", "#ffffff"], ["#ffffff", "#00529f"]],
-      "source_url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/el-deportivo-real-madrid-se-jugara-el-domingo-20-de-diciembre-a-las-21-00-h-30-11-2026"
+      "time": "2026-12-21T20:00:00+03:00",
+      "label": "الاتحاد × الشباب",
+      "note": "دوري روشن · جدة",
+      "colors": [["#fcd116", "#000000"], ["#ffffff", "#000000"]],
+      "source_url": "https://www.spl.com.sa/ar/fixtures-results"
     }
   ],
   "notices": [
     {
-      "title": "رياح شديدة وأتربة تكاد تحجب الرؤية على الطرق السريعة والمناطق المفتوحة اليوم",
-      "issuer": "المركز الوطني للأرصاد",
-      "area": "جدة ورابغ وثول والشعيبة",
-      "date": "2026-12-20",
-      "until": "2026-12-20",
-      "source_url": "https://www.spa.gov.sa/N2759636"
-    },
-    {
-      "title": "بدء الدراسة في التاسعة صباحًا في جميع مدارس الحدود الشمالية من الأحد إلى الخميس",
+      "title": "بدء الدراسة في التاسعة صباحًا في جميع مدارس الحدود الشمالية حتى الخميس",
       "issuer": "إمارة الحدود الشمالية",
       "area": "الحدود الشمالية",
       "date": "2026-12-19",
       "until": "2026-12-24",
       "source_url": "https://www.spa.gov.sa/N2759540"
-    },
-    {
-      "title": "بدء الدراسة في التاسعة صباحًا يومي الأحد والاثنين في عدد من مدارس منطقة تبوك",
-      "issuer": "إمارة منطقة تبوك",
-      "area": "تبوك وتيماء وحقل وقرى",
-      "date": "2026-12-18",
-      "until": "2026-12-21",
-      "source_url": "https://www.spa.gov.sa/N2757846"
-    },
-    {
-      "title": "بدء الحصة الأولى في الثامنة والنصف صباح الأحد في مدارس منطقة حائل",
-      "issuer": "إمارة منطقة حائل",
-      "area": "منطقة حائل",
-      "date": "2026-12-19",
-      "until": "2026-12-20",
-      "source_url": "https://sabq.org/article/LjrxTgw"
     }
   ]
 }

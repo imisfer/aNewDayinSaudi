@@ -1,19 +1,12 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "timeline": [
     {
-      "time": "2026-12-26T20:30:00+03:00",
-      "label": "هل سيتي × ليفربول",
-      "note": "الدوري الإنجليزي · هل",
-      "colors": [["#f5a12d", "#000000"], ["#c8102e", "#ffffff"]],
-      "source_url": "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/premier-league-away/hull-city-v-liverpool"
-    },
-    {
-      "time": "2026-12-26T23:00:00+03:00",
-      "label": "نيوكاسل × مانشستر سيتي",
-      "note": "الدوري الإنجليزي · نيوكاسل",
-      "colors": [["#241f20", "#ffffff"], ["#6cabdd", "#1c2c5b"]],
-      "source_url": "https://www.mancity.com/news/mens/newcastle-v-city-match-preview-pl-26-dec-63933283"
+      "time": "2026-12-27T19:30:00+03:00",
+      "label": "مانشستر يونايتد × نوتنغهام فورست",
+      "note": "الدوري الإنجليزي · مانشستر",
+      "colors": [["#da291c", "#000000"], ["#dd0000", "#ffffff"]],
+      "source_url": "https://www.manutd.com/en/matches/mens-team/fixtures?month=2026-12"
     }
   ],
   "notices": []

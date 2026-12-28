@@ -1,21 +1,29 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "timeline": [
     {
-      "time": "2026-12-28T19:30:00+03:00",
-      "label": "ألكاراز × موزيتي",
-      "note": "نصف نهائي الملوك الستة للتنس · الرياض",
-      "colors": ["#1b7f5c", "#c8a165"],
-      "source_url": "https://www.spa.gov.sa/en/N2765416"
+      "time": "2026-12-29T23:15:00+03:00",
+      "label": "إيفرتون × مانشستر سيتي",
+      "note": "الدوري الإنجليزي · ليفربول",
+      "colors": [["#003399", "#ffffff"], ["#6cabdd", "#1c2c5b"]],
+      "source_url": "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-match-preview-29-december-63933899"
     }
   ],
   "notices": [
     {
-      "title": "أمطار رعدية متوقعة على أجزاء من المملكة اليوم الاثنين وغدًا الثلاثاء",
+      "title": "أمطار خفيفة ورياح نشطة وصواعق رعدية على الرياض و6 محافظات من 1 صباحًا حتى 5 مساءً",
       "issuer": "المركز الوطني للأرصاد",
-      "date": "2026-12-26",
+      "area": "منطقة الرياض",
+      "date": "2026-12-28",
       "until": "2026-12-29",
-      "source_url": "https://www.ncm.gov.sa/ar"
+      "source_url": "https://sabq.org/article/30mgy07"
+    },
+    {
+      "title": "أمطار رعدية محتملة اليوم على أجزاء من مكة المكرمة والقصيم والرياض والشرقية",
+      "issuer": "المركز الوطني للأرصاد",
+      "date": "2026-12-29",
+      "until": "2026-12-29",
+      "source_url": "https://www.ncm.gov.sa/ar/print/todays-weather"
     }
   ]
 }

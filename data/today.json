@@ -1,36 +1,56 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "timeline": [
     {
-      "time": "2027-01-01T17:00:00+03:00",
-      "label": "نيوم × الأهلي",
-      "note": "دوري روشن · تبوك",
-      "colors": [["#0a6cd6", "#ffffff"], ["#007a3d", "#ffffff"]],
+      "time": "2027-01-02T17:55:00+03:00",
+      "label": "الدرعية × الشباب",
+      "note": "دوري روشن · الرياض",
+      "colors": [["#6b3e26", "#e3d3b5"], ["#ffffff", "#000000"]],
       "source_url": "https://www.spl.com.sa/ar/fixtures-results"
     },
     {
-      "time": "2027-01-01T19:30:00+03:00",
-      "label": "النصر × الهلال",
-      "note": "دوري روشن · الرياض",
-      "colors": [["#fcd116", "#003a8c"], ["#0050a0", "#ffffff"]],
+      "time": "2027-01-02T19:30:00+03:00",
+      "label": "القادسية × الخليج",
+      "note": "دوري روشن · الخبر",
+      "colors": [["#d71920", "#fcd116"], ["#00843d", "#fcd116"]],
       "source_url": "https://www.spl.com.sa/ar/fixtures-results"
+    },
+    {
+      "time": "2027-01-02T15:30:00+03:00",
+      "label": "برايتون × مانشستر يونايتد",
+      "note": "الدوري الإنجليزي · برايتون",
+      "colors": [["#0057b8", "#ffffff"], ["#da291c", "#000000"]],
+      "source_url": "https://www.manutd.com/en/matches/mens-team/fixtures"
+    },
+    {
+      "time": "2027-01-02T18:00:00+03:00",
+      "label": "ليفربول × كوفنتري سيتي",
+      "note": "الدوري الإنجليزي · ليفربول",
+      "colors": [["#c8102e", "#ffffff"], ["#78c5ef", "#ffffff"]],
+      "source_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-city-english-premier-league-20270102"
+    },
+    {
+      "time": "2027-01-02T23:00:00+03:00",
+      "label": "إسبانيول × برشلونة",
+      "note": "الدوري الإسباني · برشلونة",
+      "colors": [["#007fc8", "#ffffff"], ["#a50044", "#004d98"]],
+      "source_url": "https://www.fcbarcelona.com/en/matches/138452/espanyol-fc-barcelona-la-liga-2026-2027"
     }
   ],
   "notices": [
     {
-      "title": "أمطار رعدية متوقعة على معظم مناطق المملكة من غدٍ السبت حتى الثلاثاء",
+      "title": "أمطار رعدية متوسطة إلى غزيرة من اليوم السبت حتى الاثنين",
       "issuer": "المركز الوطني للأرصاد",
-      "date": "2026-12-31",
-      "until": "2027-01-05",
-      "source_url": "https://sabq.org/article/73yf4af"
+      "area": "معظم مناطق المملكة",
+      "date": "2027-01-01",
+      "until": "2027-01-04",
+      "source_url": "https://www.spa.gov.sa/en/N2769651"
     },
     {
-      "title": "أجواء باردة حتى الأحد، والصغرى بين 5 درجات ودرجة تحت الصفر",
-      "issuer": "المركز الوطني للأرصاد",
-      "area": "شمال المملكة",
-      "date": "2026-12-30",
-      "until": "2027-01-03",
-      "source_url": "https://www.alyaum.com/articles/6695907/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D8%B5%D9%81%D8%B1-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%AA%D8%AF%D8%B1%D9%8A%D8%AC%D9%8A-%D9%81%D9%8A-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-8-%D9%85%D9%86%D8%A7%D8%B7%D9%82"
+      "title": "استدعاء 5,149 مركبة «لوسيد» 2023–2026 لإصلاح وسادة الراكب الأمامي مجانًا",
+      "issuer": "وزارة التجارة",
+      "date": "2026-12-31",
+      "source_url": "https://www.spa.gov.sa/en/N2769312"
     }
   ]
 }
